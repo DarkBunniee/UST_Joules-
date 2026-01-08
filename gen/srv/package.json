@@ -1,0 +1,28 @@
+{
+    "name": "ust-employee-portal",
+    "version": "0.1.0",
+    "private": true,
+    "description": "UST Global Employee Portal - CAP (Node.js) with embedded React frontend and AI Chatbot (placeholder)",
+    "scripts": {
+        "start": "cds run",
+        "dev": "cds watch",
+        "dev:local": "concurrently -k \"npm run dev\" \"cd app && npm run start\"",
+        "dev:hybrid": "concurrently -k \"npm run dev -- --profile hybrid\" \"cd app && npm run start\"",
+        "db:deploy": "npx cds deploy --to sqlite:db/data.db",
+        "db:reset": "node ./scripts/reset-db.js",
+        "build": "cds build --clean && (cd app && npm run build)",
+        "postinstall": "cds build --production"
+    },
+    "engines": {
+        "node": ">=16"
+    },
+    "dependencies": {
+        "@sap/cds": "^8.9.8",
+        "@sap/hana-client": "^2.27.19",
+        "sqlite3": "^5.1.2"
+    },
+    "devDependencies": {
+        "@sap/cds-dk": "^8.9.0",
+        "concurrently": "^8.2.2"
+    }
+}

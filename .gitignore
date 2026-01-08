@@ -1,0 +1,118 @@
+############################################
+# Node.js / CAP (Cloud Application Programming)
+############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.gen/
+gen/
+dist/
+build/
+target/
+tmp/
+.temp/
+
+############################################
+# Environment & Secrets (CRITICAL)
+############################################
+.env
+.env.*
+*.env
+
+.cdsrc.json
+.cdsrc-private.json
+.cdsrc-private_qa.json
+
+default-env.json
+service-key.json
+xs-security.json
+
+############################################
+# SAP BTP / Cloud Foundry
+############################################
+.mta/
+*.mtar
+
+cf*.log
+deployment*.log
+
+############################################
+# SAP CAP Runtime / DB
+############################################
+*.db
+*.sqlite
+*.hdbtable
+*.hdbview
+*.hdbcds
+*.hdbsynonym
+*.hdbprocedure
+
+############################################
+# SAP UI5 / Fiori
+############################################
+dist/
+webapp/test-results/
+webapp/localService/
+ui5-local.yaml
+ui5.yaml
+
+############################################
+# SAP BAS / VS Code
+############################################
+.vscode/
+.project
+.settings/
+.classpath
+
+############################################
+# Logs
+############################################
+logs/
+*.log
+
+############################################
+# OS / System Files
+############################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+############################################
+# Archives & Binaries
+############################################
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+############################################
+# Test / Coverage
+############################################
+coverage/
+.nyc_output/
+
+############################################
+# Python (if GenAI / RAG / scripts used)
+############################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+############################################
+# Jupyter / AI Experiments
+############################################
+.ipynb_checkpoints/
+
+############################################
+# Misc
+############################################
+*.swp
+*.swo
+*.bak
